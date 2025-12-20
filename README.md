@@ -24,9 +24,9 @@
    java Main
 
 ## Example
-<img width="771" height="476" alt="Screenshot 2025-12-21 010838" src="https://github.com/user-attachments/assets/3fbae90c-38d6-40a7-8192-8f11afd6e073" />
+<img width="771" height="476" alt="Screenshot 2025-12-21 010838" src="images/Screenshot 2025-12-21 010838.png" />
 
-<img width="764" height="250" alt="Screenshot 2025-12-21 010859" src="https://github.com/user-attachments/assets/d9710af5-9bea-4adc-a8f3-e3c224de319a" />
+<img width="764" height="250" alt="Screenshot 2025-12-21 010859" src="images/Screenshot 2025-12-21 010859.png" />
 
-<img width="764" height="250" alt="Screenshot 2025-12-21 010918" src="https://github.com/user-attachments/assets/d9710af5-9bea-4adc-a8f3-e3c224de319a" />
+<img width="764" height="250" alt="Screenshot 2025-12-21 010918" src="images/Screenshot 2025-12-21 010918.png" />
 
