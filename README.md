@@ -28,5 +28,5 @@
 
 <img width="764" height="250" alt="Screenshot 2025-12-21 010859" src="images/Screenshot 2025-12-21 010859.png" />
 
-<img width="764" height="250" alt="Screenshot 2025-12-21 010918" src="images/Screenshot 2025-12-21 010918.png" />
+<img width="650" height="250" alt="Screenshot 2025-12-21 010918" src="images/Screenshot 2025-12-21 010918.png" />
 
